@@ -1,0 +1,3 @@
+-- DBMS-2 Practical Assignment
+-- Unit 1: PL/SQL Basics
+-- Program 1: Simple Interest Calculation
